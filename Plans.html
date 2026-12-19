@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="Cognify.css">
+</head>
+<body>
+<!-- HEADER -->
+    <header>
+        <div class="container">
+            <div class="navbar">
+
+                <div class="logo">
+                    <a href="Cognify.html">
+                        <img src="Media Files/Cognify Logo with Spark Accents 2.png" alt="Cognify">
+                    </a>
+                </div>
+
+                <div class="navbar-content" id="main-navigation">
+                    <ul>
+                        <li><a href="Cognify.html">Home</a></li>
+                        <li><a href="Courses.html">Courses</a></li>
+                        <li><a href="Plans.html">Plans</a></li>
+                        <li><a href="Plans.html#faq">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <!-- Mobile menu icon -->
+
+                <button class="menu-toggle" type="button"
+                        aria-label="Toggle navigation"
+                        aria-expanded="false"
+                        aria-controls="main-navigation">
+
+                    <img src="Media Files/menu.png" alt="">
+
+                </button>
+            </div>
+        </div>
+    </header>
+<!-- HEADER END -->
+
+<!-- Pricing Tabs -->
+    <section class="pricing-section">
+        <div id="pricing-tabs">
+            <!-- OUTER TABS -->
+
+            <ul class="pricing-nav">
+                <li><a href="#parents" class="tabs-anchor">For Parents</a></li>
+                <li><a href="#schools" class="tabs-anchor">For Schools</a></li>
+            </ul>
+            <!-- PARENTS SECTION -->
+
+            <div id="parents">
+                <h2 class="pricing-title">
+                    One plan. <Span class="blue">Every skill.</Span>
+                </h2>
+                <p class="pricing-description">
+                    Give your child the skills of tomorrow — today.
+                    Everything in one learning platform.
+                </p>
+                <div id="parent-tabs">
+                    <ul class="pricing-nav">
+                        <li>
+                            <a href="#parent-monthly" class="tabs-anchor">Monthly</a>
+                        </li>
+                        <li>
+                            <a href="#parent-annual" class="tabs-anchor">
+                                Annual <span>Save 60%</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <div id="parent-monthly">
+                        <div class="pricing-cards">
+                            <div class="pricing-card">
+                                <div class="price-top">
+                                    <h3>PKR 2,000 <small>/month</small></h3>
+                                    <p>Per learner · Billed monthly</p>
+                                </div>
+                                <div class="price-body">
+                                    <h3>Course Membership</h3>
+                                    <p>Full access to Cognify online courses.</p>
+                                    <hr>
+                                    <ul class="features">
+                                        <li>Access to all online courses</li>
+                                        <li>Dedicated learner dashboard</li>
+                                        <li>Quizzes and certificates</li>
+                                        <li>Downloadable course resources</li>
+                                    </ul>
+                                    <a href="Courses.html#contact-form" class="price-btn">
+                                        Start Subscription »
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="parent-annual">
+                        <div class="pricing-cards">
+                            <div class="pricing-card">
+                                <div class="price-top">
+                                    <h3>PKR 9,600 <small>/year</small></h3>
+                                    <p>Per learner · Billed annually</p>
+                                </div>
+                                <div class="price-body">
+                                    <h3>Course Membership</h3>
+                                    <p>Full access to Cognify online courses.</p>
+                                    <hr>
+                                    <ul class="features">
+                                        <li>Access to all online courses</li>
+                                        <li>Dedicated learner dashboard</li>
+                                        <li>Quizzes and certificates</li>
+                                        <li>Downloadable course resources</li>
+                                    </ul>
+                                    <a href="Courses.html#contact-form" class="price-btn">
+                                        Start Subscription »
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SCHOOLS SECTION -->
+
+            <div id="schools">
+                <h2 class="pricing-title">
+                    Bring smarter learning<br>
+                    to every classroom.
+                </h2>
+                <p class="pricing-description">
+                    Modern learning solutions designed
+                    to scale with your school.
+                </p>
+                <div id="school-tabs">
+                    <ul class="pricing-nav">
+                        <li>
+                            <a href="#school-monthly" class="tabs-anchor">Monthly</a>
+                        </li>
+                        <li>
+                            <a href="#school-annual" class="tabs-anchor">
+                                Annual <span>Save with annual billing</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <div id="school-monthly">
+                        <div class="pricing-cards">
+
+                            <!-- BASIC CARD -->
+                            <div class="pricing-card">
+                                <div class="price-top basic">
+                                    <h3>PKR 30,000 <small>/month</small></h3>
+                                    <p>Billed monthly</p>
+                                </div>
+                                <div class="price-body">
+                                    <h3>Basic</h3>
+                                    <p>Everything a school needs to get started.</p>
+                                    <hr>
+                                    <ul class="features">
+                                        <li>Up to 300 students</li>
+                                        <li>Full learning curriculum</li>
+                                        <li>Teacher support materials</li>
+                                        <li>Student assessments</li>
+                                        <li>Certificate generation</li>
+                                        <li>School management dashboard</li>
+                                    </ul>
+                                    <a href="Courses.html#contact-form" class="price-btn basic">
+                                        Talk to schools team »
+                                    </a>
+                                </div>
+                            </div>
+
+                        <!-- PRO CARD -->
+                            <div class="pricing-card">
+                                <div class="price-top pro">
+                                    <p class="popular">POPULAR</p>
+                                    <h3>PKR 75,000 <small>/month</small></h3>
+                                    <p>Billed monthly</p>
+                                </div>
+
+                                <div class="price-body">
+                                    <h3>Pro</h3>
+                                    <p>Everything in Basic, plus advanced tools.</p>
+                                    <hr>
+                                    <ul class="features">
+                                        <li>Everything in Basic</li>
+                                        <li>Performance insights</li>
+                                        <li>Advanced reporting and analytics</li>
+                                        <li>Priority support</li>
+                                        <li>Dedicated onboarding</li>
+                                        <li>Access to premium resources</li>
+                                    </ul>
+                                    <a href="Courses.html#contact-form" class="price-btn">
+                                        Talk to schools team »
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="school-annual">
+                        <div class="pricing-cards">
+                            <div class="pricing-card">
+                                <div class="price-top basic">
+                                    <h3>PKR 300,000 <small>/year</small></h3>
+                                    <p>Billed annually</p>
+                                </div>
+                                <div class="price-body">
+                                    <h3>Basic</h3>
+                                    <p>Everything a school needs to get started.</p>
+
+                                    <hr>
+                                    <ul class="features">
+                                        <li>Up to 300 students</li>
+                                        <li>Full learning curriculum</li>
+                                        <li>Teacher support materials</li>
+                                        <li>Student assessments</li>
+                                        <li>Certificate generation</li>
+                                        <li>School management dashboard</li>
+                                    </ul>
+                                    <a href="#" class="price-btn basic">
+                                        Talk to schools team »
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="pricing-card">
+                                <div class="price-top pro">
+                                    <p class="popular">POPULAR</p>
+                                    <h3>PKR 750,000 <small>/year</small></h3>
+                                    <p>Billed annually</p>
+                                </div>
+                                <div class="price-body">
+                                    <h3>Pro</h3>
+                                    <p>Everything in Basic, plus advanced tools.</p>
+                                    <hr>
+                                    <ul class="features">
+                                        <li>Everything in Basic</li>
+                                        <li>Performance insights</li>
+                                        <li>Advanced reporting and analytics</li>
+                                        <li>Priority support</li>
+                                        <li>Dedicated onboarding</li>
+                                        <li>Access to premium resources</li>
+                                    </ul>
+                                    <a href="#" class="price-btn">
+                                        Talk to schools team »
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Pricing Section END -->
+
+<!-- FAQ Accordian -->
+    <section class="faq-section" id="faq">
+        <div class="faq-container">
+
+            <!-- LEFT SIDE -->
+            <div class="faq-left">
+                <span>QUESTIONS</span>
+                <h2>Subscription<br>details,<br> <span class="blue">answered.</span></h2>
+                <p>
+                    Still unsure? Reach out to our support
+                    team. We're here to help.
+                </p>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="faq-right">
+                <div id="faq-accordion">
+                    <h3>Who can register for a learning subscription?</h3>
+                    <div class="faq-content">
+                        <p>
+                            Cognify is designed for learners of all ages
+                            who want to develop new skills and expand
+                            their knowledge.
+                        </p>
+                    </div>
+                    <h3>If I have more than one child, do I pay once or per child?</h3>
+                    <div class="faq-content">
+                        <p>
+                            Each learner requires an individual subscription
+                            to maintain their own learning progress.
+                        </p>
+                    </div>
+                    <h3>Do you provide e-certificates?</h3>
+                    <div class="faq-content">
+                        <p>
+                            Yes, learners receive digital certificates
+                            upon successful completion of eligible courses.
+                        </p>
+                    </div>
+                    <h3>How do payments work?</h3>
+                    <div class="faq-content">
+                        <p>
+                            You can choose between monthly and annual
+                            subscription plans.
+                        </p>
+                    </div>
+                    <h3>Which devices are required?</h3>
+                    <div class="faq-content">
+                        <p>
+                            You can access Cognify using a laptop,
+                            desktop, tablet or smartphone with an
+                            internet connection.
+                        </p>
+                    </div>
+                    <h3>Can I cancel anytime?</h3>
+                    <div class="faq-content">
+                        <p>
+                            You can cancel your subscription before
+                            your next billing cycle.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- FAQ Accordian End -->
+
+<!-- Footer -->
+<footer class="footer">
+
+<!-- Footer Heading -->
+    <!-- <div class="footer-heading">
+        <h2>
+            Learn today.
+            <span>Lead tomorrow.</span>
+        </h2>
+        <p>
+            Discover new skills, explore your potential
+            and build the confidence to thrive in an
+            ever-changing world.
+        </p>
+    </div> -->
+
+<!-- Main Footer Content -->
+    <div class="footer-content">
+        <div class="footer-about">
+            <img src="Media Files/Cognify Logo with Radiant Accents.png"
+                 class="footer-logo" alt="Cognify">
+            <p>
+                Making learning accessible, engaging
+                and future-ready. Explore AI, coding,
+                robotics and beyond.
+            </p>
+
+            <h4>SHARE COGNIFY</h4>
+            <div class="a2a_kit a2a_kit_size_32 a2a_default_style">
+                <a class="a2a_button_facebook"></a>
+                <a class="a2a_button_whatsapp"></a>
+                <a class="a2a_button_x"></a>
+                <a class="a2a_button_linkedin"></a>
+                <!-- <a class="a2a_dd"
+                href="https://www.addtoany.com/share"></a> -->
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+
+        <div class="footer-links">
+            <h4>QUICK LINKS</h4>
+
+            <ul>
+                <li><a href="Cognify.html">Home</a></li>
+                <li><a href="Courses.html">Courses</a></li>
+                <li><a href="Plans.html">Plans</a></li>
+                <li><a href="Plans.html#faq">FAQs</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h4>GET IN TOUCH</h4>
+
+            <div class="contact-item">
+                <h5>EMAIL</h5>
+                <p>support@cognify.example</p>
+            </div>
+
+            <div class="contact-item">
+                <h5>PHONE</h5>
+                <p>+92 XXX XXXXXXX</p>
+            </div>
+
+            <div class="contact-item">
+                <h5>OFFICE</h5>
+                <p>Karachi, Pakistan</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Copyright Bar -->
+    <div class="footer-bottom">
+        <p>© 2026 Cognify. All rights reserved.</p>
+        <p>Learning has no limits.</p>
+
+    </div>
+</footer>
+<!-- FOOTER End -->
+
+<script async src="https://static.addtoany.com/menu/page.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.14.2/jquery-ui.min.js"></script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+
+<script src="Cognify.js"></script>
+</body>
+</html>
